@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindPal - AI Mental Wellness Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MindPal 🧠</h1>
+            <p>Your AI companion for mental wellness</p>
+        </header>
+
+        <div class="chat-container" id="chatContainer">
+            <!-- Messages will appear here -->
+            <div class="message ai-message">
+                Hi there! I'm MindPal. How are you feeling today?
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Type how you're feeling...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+        <div class="features">
+            <button class="feature-btn" onclick="startBreathingExercise()">
+                🌬️ Breathing Exercise
+            </button>
+            <button class="feature-btn" onclick="logMood()">
+                📊 Log My Mood
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
