@@ -1,0 +1,1 @@
+# Ravi-Ranjan-tech-web-based-prototype-of-MindPal
